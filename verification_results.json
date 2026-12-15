@@ -1,0 +1,125 @@
+{
+  "checker": "attack-enforced-anonymity-opacity-game",
+  "method": "least-attractor versus exhaustive positional-policy enumeration",
+  "agv_example": {
+    "0": {
+      "arena_states": 10,
+      "arena_edges": 12,
+      "attractor_states": 6,
+      "initial_winning": false,
+      "initial_rank": null,
+      "rank_layer_sizes": {
+        "0": 2,
+        "1": 2,
+        "2": 1,
+        "3": 1
+      }
+    },
+    "1": {
+      "arena_states": 25,
+      "arena_edges": 37,
+      "attractor_states": 25,
+      "initial_winning": true,
+      "initial_rank": 4,
+      "rank_layer_sizes": {
+        "0": 7,
+        "1": 8,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "5": 1
+      }
+    },
+    "2": {
+      "arena_states": 35,
+      "arena_edges": 51,
+      "attractor_states": 35,
+      "initial_winning": true,
+      "initial_rank": 4,
+      "rank_layer_sizes": {
+        "0": 12,
+        "1": 13,
+        "2": 5,
+        "3": 3,
+        "4": 2
+      }
+    }
+  },
+  "exhaustive_sweeps": [
+    {
+      "n": 1,
+      "events": [
+        "a"
+      ],
+      "budgets": [
+        0,
+        1,
+        2
+      ],
+      "objectives": [
+        "anonymity",
+        "opacity"
+      ],
+      "instances": 36,
+      "arena_states_total": 168,
+      "state_level_comparisons": 168,
+      "positional_policy_assignments_enumerated": 72,
+      "maximum_arena_states": 10,
+      "maximum_policy_space_per_instance": 4,
+      "mismatches": [],
+      "elapsed_seconds": 0.0019359359999953085
+    },
+    {
+      "n": 2,
+      "events": [
+        "a"
+      ],
+      "budgets": [
+        0,
+        1,
+        2
+      ],
+      "objectives": [
+        "anonymity",
+        "opacity"
+      ],
+      "instances": 2880,
+      "arena_states_total": 22110,
+      "state_level_comparisons": 22110,
+      "positional_policy_assignments_enumerated": 11000,
+      "maximum_arena_states": 23,
+      "maximum_policy_space_per_instance": 32,
+      "mismatches": [],
+      "elapsed_seconds": 0.38835229800000093
+    },
+    {
+      "n": 2,
+      "events": [
+        "a",
+        "b"
+      ],
+      "budgets": [
+        0,
+        1
+      ],
+      "objectives": [
+        "anonymity",
+        "opacity"
+      ],
+      "instances": 30720,
+      "arena_states_total": 233120,
+      "state_level_comparisons": 233120,
+      "positional_policy_assignments_enumerated": 83040,
+      "maximum_arena_states": 18,
+      "maximum_policy_space_per_instance": 8,
+      "mismatches": [],
+      "elapsed_seconds": 2.435586921999999
+    }
+  ],
+  "random_crosscheck": {
+    "seed": 20261215,
+    "samples": 200,
+    "positional_policy_assignments_enumerated": 849,
+    "mismatches": []
+  }
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository and the associated manuscript. Replace the repository URL after publication."
+title: "Exhaustive Checker for the Attack-Enforced Anonymity and Opacity Game"
+authors:
+  - family-names: Li
+    given-names: Xiaoyan
+  - family-names: Hadjicostis
+    given-names: Christoforos N.
+version: 1.0.0
+date-released: 2026-12-15
